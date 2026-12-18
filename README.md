@@ -45,7 +45,8 @@ For every transaction, it returns a risk decision (**APPROVE**, **REVIEW**, or *
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Harisaisri/credit-card-fraud-detection
+
 cd "credit card fraud detection"
 python -m venv venv
 .\venv\Scripts\Activate.ps1   # On Mac/Linux: source venv/bin/activate
