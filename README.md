@@ -85,3 +85,7 @@ python -m pytest -v
 | `GET` | `/health` | Checks API and model artifact status |
 | `POST` | `/predict` | Scores one transaction and returns top 3 SHAP risk factors |
 | `POST` | `/predict_batch` | Scores multiple transactions in a single vectorized request |
+
+
+**Live Dashboard:** https://credit-card-fraud-detection-dsj3cddbx26odzn8moevjx.streamlit.app/  
+**Live API Docs:** https://credit-card-fraud-detection-i5yb.onrender.com/docs
