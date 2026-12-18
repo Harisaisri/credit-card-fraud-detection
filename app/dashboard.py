@@ -1,12 +1,15 @@
 import json
+import os
 
 import altair as alt
 import pandas as pd
 import requests
 import streamlit as st
 
-SINGLE_API_URL = "http://127.0.0.1:8000/predict"
-BATCH_API_URL = "http://127.0.0.1:8000/predict_batch"
+API_BASE_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
+SINGLE_API_URL = f"{API_BASE_URL}/predict"
+BATCH_API_URL = f"{API_BASE_URL}/predict_batch"
+
 REQUIRED_COLUMNS = ["Time"] + [f"V{i}" for i in range(1, 29)] + ["Amount"]
 DEFAULT_THRESHOLD = 0.9318
 
